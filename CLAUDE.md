@@ -1,6 +1,6 @@
 # MovieDude – Projektnotizen für Claude
 
-Details zu Aufbau und Änderungen: `docs/ARCHITEKTUR.md`.
+Details zu Aufbau und Änderungen: `docs/ARCHITEKTUR.md`. Aktueller Stand und nächste Schritte: `STAND.md`.
 
 Private Filmauswahl-App von Tobias („Dude“) und seiner Frau Sarah. Sprache im Umgang: Deutsch, locker, kurz.
 Live: https://toerdmann.github.io/moviedude/ (GitHub Pages, Branch `main`, Root).
@@ -27,6 +27,7 @@ Live: https://toerdmann.github.io/moviedude/ (GitHub Pages, Branch `main`, Root)
 - Commits immer als `toerdmann <340679489+toerdmann@users.noreply.github.com>`, nie mit Gmail-Adresse.
 - Cache-Version (`?v=` in `index.html`) setzt `tests/run.sh` automatisch über `scripts/bump.sh`, sobald App-Dateien geändert sind.
 - Größere Features erst als Konzept besprechen, dann bauen.
+- Am Ende jeder Session `STAND.md` aktualisieren (Datum, Stand, Als Nächstes, Letzte Session) und mit committen.
 - Verfügbarkeit: „Heute verfügbar“ = eigenes Regal oder aktiver Dienst; Prime zählt nicht bei englischem Original ohne O-Ton (noov).
 - Trailer: bei englischem Original englisch, sonst deutsch.
 
